@@ -1,0 +1,78 @@
+{
+  "functions": {
+    "source": ".",
+    "codebase": "default",
+    "ignore": [
+      ".firebase/**",
+      ".git/**",
+      ".github/**",
+      ".vscode/**",
+      "dist/**",
+      "node_modules/**",
+      "public/**",
+      "src/**",
+      "supabase/**",
+      "firebase.json",
+      ".firebaserc",
+      ".firebaseignore",
+      "firebase-debug.log",
+      "firebase-debug.*.log"
+    ]
+  },
+  "hosting": {
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/login",
+        "function": {
+          "functionId": "login",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/logout",
+        "function": {
+          "functionId": "logout",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/session",
+        "function": {
+          "functionId": "session",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/data",
+        "function": {
+          "functionId": "data",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/users",
+        "function": {
+          "functionId": "users",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/account-pin",
+        "function": {
+          "functionId": "accountPin",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
