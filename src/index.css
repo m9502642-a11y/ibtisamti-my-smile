@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Tajawal', sans-serif;
+}
+
+body {
+  background: #F7FAFF;
+  color: #1A202C;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E0;
+  border-radius: 9999px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.receipt-paper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 140mm;
+  min-height: 145mm;
+  margin: 0 auto;
+  padding: 6mm;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #172033;
+  border-radius: 4mm;
+  font-family: 'Tajawal', sans-serif;
+}
+
+.receipt-header {
+  text-align: center;
+  padding-bottom: 4mm;
+  border-bottom: 1px solid #172033;
+}
+
+.receipt-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1mm;
+}
+
+.receipt-logo span {
+  margin-top: -2mm;
+  color: #2563eb;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.receipt-location-pill {
+  display: inline-block;
+  margin: 1mm 0 2mm;
+  padding: 1mm 4mm;
+  color: #2563eb;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.receipt-clinic-name {
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.receipt-clinic-name span {
+  color: #2563eb;
+}
+
+.receipt-clinic-name strong {
+  color: #111827;
+}
+
+.receipt-subtitle {
+  margin-top: 1mm;
+  font-size: 10px;
+  color: #4a5568;
+}
+
+.receipt-badges {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2mm;
+  margin-top: 2mm;
+}
+
+.receipt-badges span,
+.receipt-badges b {
+  padding: 1mm 3mm;
+  border-radius: 20px;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.receipt-badges span {
+  color: #2563eb;
+  background: #f5f8ff;
+  border: 1px solid #dbeafe;
+}
+
+.receipt-badges b {
+  color: #fff;
+  background: #172033;
+}
+
+.receipt-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+  margin: 4mm 0;
+}
+
+.receipt-meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  min-width: 0;
+  min-height: 13mm;
+  padding: 2.5mm;
+  background: #f5f8ff;
+  border: 1px solid #dbeafe;
+  border-radius: 3mm;
+}
+
+.receipt-meta > div:first-child {
+  background: #f7faff;
+}
+
+.receipt-meta > div:nth-child(2) {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.receipt-meta span {
+  color: #526079;
+  font-size: 8px;
+}
+
+.receipt-meta strong {
+  overflow-wrap: anywhere;
+  font-size: 9px;
+}
+
+.receipt-meta strong:empty {
+  min-height: 3mm;
+  border-bottom: 1px dotted #64748b;
+}
+
+.receipt-section-title {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  margin: 3mm 0 2mm;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.receipt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9px;
+}
+
+.receipt-table th {
+  padding: 2mm 2.5mm;
+  color: #fff;
+  background: #172033;
+  text-align: right;
+}
+
+.receipt-table td {
+  padding: 2mm 2.5mm;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.receipt-table th:last-child,
+.receipt-table td:last-child {
+  width: 30%;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.receipt-empty {
+  height: 17mm;
+  color: #8993a5;
+  text-align: center !important;
+}
+
+.receipt-payment {
+  margin-top: 2mm;
+  color: #1e40af;
+  text-align: left;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.receipt-notes {
+  margin-top: 4mm;
+  padding: 3mm;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f7faff;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.receipt-signature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5mm;
+  margin-top: 11mm;
+  padding-top: 4mm;
+  border-top: 1px dashed #d5dce8;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.receipt-signature i {
+  width: 42mm;
+  border-bottom: 1px dotted #64748b;
+}
+
+.receipt-footer {
+  margin-top: 5mm;
+  padding-top: 2.5mm;
+  border-top: 1px solid #dbeafe;
+  color: #526079;
+  text-align: center;
+  font-size: 8px;
+}
+
+.receipt-footer span {
+  color: #ec4899;
+}
